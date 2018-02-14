@@ -1,1 +1,1 @@
-Bienvenue dans le wiki de l'API. Dans ce wiki vous retrouverez les méthodes de l'API ainsi que comment la mettre dans un plugin.
+Bienvenue dans le wiki de l'API. Dans ce wiki vous retrouverez les méthodes de l'API ainsi que comment la mettre dans un plugin. L'API est encore en construction. Si vous voulez voir comment je l'utilise allez faire un tour sur ma chaîne YouTube : https://www.youtube.com/channel/UCQApxedpKcOwcQQjnknF2wg
